@@ -14,7 +14,9 @@ end, { desc = "Clean all multicursors" })
 vim.keymap.set("n", "T", ":terminal<cr>", { desc = "Open terminal" })
 
 -- GrugFar
-vim.keymap.set("n", "<leader>r", ":GrugFar<cr>", { desc = "Open replace window" })
+vim.keymap.set("n", "<leader>r", function()
+  require('grug-far').open({ transient = true })
+end, { desc = "Open replace buffer" })
 
 -- Buffers
 vim.keymap.set("n", "<leader>bb", ":bd<cr>", { desc = "Close active buffer" })
@@ -22,11 +24,11 @@ vim.keymap.set("n", "<leader>bh", ":bp<cr>", { desc = "Prev Buffer" })
 vim.keymap.set("n", "<leader>bl", ":bn<cr>", { desc = "Next Buffer" })
 
 -- LuaSnip
-vim.keymap.set({ "i", "s" }, "<A-l>", function() require("luasnip").jump(1) end, { silent = true })
+vim.keymap.set({ "i", "s" }, "<A-l>", function() require("lua.plugins.autopairs").jump(1) end, { silent = true })
 vim.keymap.set({ "i", "s" }, "<A-h>", function() require("luasnip").jump(-1) end, { silent = true })
 
 -- FzfLua
-vim.keymap.set("n", "<leader>fg", ":FzfLua live_grep<cr>", { desc = "Live grep" })
+vim.keymap.set("n", "<leader>fg", ":FzfLua live_grep<cr>", { desc = "Find in live grep" })
 vim.keymap.set("n", "<leader>fb", ":FzfLua buffers<cr>", { desc = "Find buffers" })
 vim.keymap.set("n", "<leader>ff", ":FzfLua files<cr>", { desc = "Find files" })
 vim.keymap.set("n", "<leader>fr", ":FzfLua oldfiles<cr>", { desc = "Find old files" })
