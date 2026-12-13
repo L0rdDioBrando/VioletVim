@@ -4,7 +4,7 @@ require("conform").setup({
   formatters_by_ft = {
     lua = { "stylua" },
     go = { "goimports", "gofmt" },
-    python = { "isort" },
+    python = { "ruff_format", "ruff_fix", "ruff_organize_imports" },
     nix = { "nix-fmt" },
     json = { "jq" },
     jsonc = { "jq" },
