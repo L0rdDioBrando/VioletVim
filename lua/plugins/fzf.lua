@@ -1,4 +1,4 @@
-vim.env.FZF_DEFAULT_OPTS = nil -- Don't use system $FZF_DEFAULT_OPTS
+vim.env.FZF_DEFAULT_OPTS = nil -- Don't use $FZF_DEFAULT_OPTS
 vim.pack.add({ "https://github.com/ibhagwan/fzf-lua", "https://github.com/nvim-tree/nvim-web-devicons" })
 
 require("fzf-lua").setup {
