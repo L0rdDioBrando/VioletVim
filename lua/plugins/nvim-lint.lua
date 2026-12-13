@@ -7,10 +7,7 @@ require("lint").linters_by_ft = {
   json = { "jsonlint" },
   python = { "ruff" },
   css = { "stylelint" },
-  c = { "cpplint" },
-  cpp = { "cpplint" },
   lua = { "stylua" },
-  javascript = { "eslint_d" },
   nix = { "statix" },
   markdown = { "markdownlint-cli2" },
 }
