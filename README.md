@@ -47,7 +47,7 @@ git clone https://github.com/L0rdDioBrando/VioletVim.git $HOME/.config/nvim
 
 - File manager: [oil.nvim](https://github.com/stevearc/oil.nvim/)
 
-- Find files: [fzf-lua](https://github.com/ibhagwan/fzf-lua/)
+- Fuzzy finder: [fzf-lua](https://github.com/ibhagwan/fzf-lua/)
 
 - Colorscheme: [catppuccin-macchiato](https://github.com/catppuccin/nvim/)
 
@@ -59,17 +59,18 @@ git clone https://github.com/L0rdDioBrando/VioletVim.git $HOME/.config/nvim
 
 - Formatters, LSP & Linters: [conform.nvim](https://github.com/stevearc/conform.nvim/), [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig/) & [nvim-lint](https://github.com/mfussenegger/nvim-lint/)
 
-- Indent: [blink.indent](https://github.com/saghen/blink.indent/)
+- Indents: [blink.indent](https://github.com/saghen/blink.indent/)
 
 - Snippets: [LuaSnip](https://github.com/L3MON4D3/LuaSnip/)
 
-- Highlighting: [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
+- Syntax highlighting: [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter/)
 
-- Colors highlight: [nvim-colorizer.lua](https://github.com/catgoose/nvim-colorizer.lua/)
+- Color highlighting: [nvim-colorizer.lua](https://github.com/catgoose/nvim-colorizer.lua/)
 
 - Others:
   - [nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons/)
   - [nvim-surround](https://github.com/kylechui/nvim-surround/)
+  - [grug-far.nvim](https://github.com/MagicDuck/grug-far.nvim/)
 
 ## Structure:
 ```
@@ -83,24 +84,22 @@ git clone https://github.com/L0rdDioBrando/VioletVim.git $HOME/.config/nvim
 ├── LICENSE
 ├── lua
 │   ├── core
-│   │   ├── colors.lua
 │   │   ├── keymaps.lua
 │   │   └── options.lua
 │   └── plugins
 │       ├── autopairs.lua
 │       ├── blink-cmp.lua
 │       ├── blink-indent.lua
+│       ├── catppuccin.lua
 │       ├── colorizer.lua
 │       ├── conform.lua
 │       ├── fzf.lua
-│       ├── gitsigns.lua
 │       ├── heirline.lua
 │       ├── lsp-config.lua
 │       ├── luasnip.lua
 │       ├── nvim-lint.lua
 │       ├── nvim-web-devicons.lua
 │       ├── oil.lua
-│       ├── surround.lua
 │       └── treesitter.lua
 └── README.md
 ```
