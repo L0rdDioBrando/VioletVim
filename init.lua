@@ -17,8 +17,8 @@ require("plugins.fzf")
 require("plugins.oil")
 
 vim.schedule(function()
-  vim.pack.add({ "https://github.com/lewis6991/gitsigns.nvim" })
   vim.pack.add({
+    "https://github.com/lewis6991/gitsigns.nvim",
     "https://github.com/kylechui/nvim-surround",
     "https://github.com/MagicDuck/grug-far.nvim"
   })
