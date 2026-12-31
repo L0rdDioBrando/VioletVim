@@ -8,11 +8,9 @@ require("catppuccin").setup({
     Normal = { bg = colors.base, fg = colors.text },
     NormalFloat = { fg = colors.lavender },
     FloatBorder = { fg = colors.lavender },
-    Pmenu = { bg = colors.mantle, fg = colors.lavender },
     FloatTitle = { bg = colors.base, fg = colors.lavender },
+    Pmenu = { bg = colors.mantle, fg = colors.text },
     Directory = { fg = colors.lavender },
-    -- Which-Key
-    WhichKeyBorder = { fg = colors.lavender },
     -- Fzf-Lua
     FzfLuaBorder = { fg = colors.lavender },
     FzfLuaNormal = { bg = colors.base, fg = colors.lavender },
